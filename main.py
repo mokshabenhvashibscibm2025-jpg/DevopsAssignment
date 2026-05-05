@@ -1,5 +1,5 @@
 # ============================================================
-#   BOOKMYSHOW - Movie Ticket Booking System
+#     Movie Ticket Booking System
 #   Concepts: list, dictionary, tuple, for loop, while loop,
 #             if else, try except, functions
 # ============================================================
